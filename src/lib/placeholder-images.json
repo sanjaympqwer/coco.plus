@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-avatar-1",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjA5MjcyMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "map-background",
+      "description": "A satellite map background",
+      "imageUrl": "https://images.unsplash.com/photo-1536430291604-5e07b05f0592?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzYXRlbGxpdGUlMjBtYXB8ZW58MHx8fHwxNzYwODkyMzA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "satellite map"
+    },
+    {
+      "id": "pickup-photo",
+      "description": "Photo of coconuts at pickup",
+      "imageUrl": "https://images.unsplash.com/photo-1667151063319-4e9aaacbbdc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2NvbnV0cyUyMHRydWNrfGVufDB8fHx8MTc2MDkzODI2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coconuts truck"
+    },
+    {
+      "id": "delivery-photo",
+      "description": "Photo of coconuts at delivery",
+      "imageUrl": "https://images.unsplash.com/photo-1741269947672-60f1558b96cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2NvbnV0cyUyMHdhcmVob3VzZXxlbnwwfHx8fDE3NjA5MzgyNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coconuts warehouse"
+    }
+  ]
+}
